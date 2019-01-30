@@ -13,7 +13,7 @@ generate_prerelease_script.py \
     hebiros:git:https://github.com/HebiRobotics/HEBI-ROS.git:develop \
   --level 1 \
   --output-dir ./
-./prerelease
+./prerelease.sh
 ```
 - Open pull request *INTO DEVELOP* with version number change in `package.xml` and update to `CHANGELOG.rst` (in each package).  Wait before merging to ensure the Travis CI builds finish successfully.  Note that you can use `catkin_generate_changelog` to help with the generation of the `CHANGELOG.rst` file.
 - Wait for the PR to be approved, and merge into `develop`.
