@@ -27,3 +27,4 @@ git tag -a <version number goes here>
 git push --follow-tags
 ```
 - To release to the ROS build servers, follow the steps, starting at #3, at http://wiki.ros.org/bloom/Tutorials/ReleaseCatkinPackage.
+- (At the end, manually open PR.  I look at other examples of open pull requests to figure out what to do here.)
