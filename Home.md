@@ -1,6 +1,6 @@
 Welcome to the HEBI-ROS wiki!
 
-Release Process (note -- this differs from the standard `bloom` process because we are using the `gitflow` workflow.
+Release Process (note -- this differs from the standard `bloom` process because we are using the `gitflow` workflow.)
 - Ensure all tests pass, and code is ready for release
 - Run a pre-release, making sure it succeeds, using the following commands:
 ```
